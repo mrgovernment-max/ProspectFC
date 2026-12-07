@@ -160,8 +160,8 @@
       <div class="container">
         <div class="filter-container">
           <select name="season" id="season">
-            <option value="season3">2026/27</option>
-            <option value="season2" selected>2025/26</option>
+            <option value="season3" selected>2026/27</option>
+            <option value="season2">2025/26</option>
             <option value="season1">2024/25</option>
             <option value="alltime">ALL TIME</option>
           </select>
@@ -298,16 +298,12 @@
       const filterButtons = document.querySelectorAll(".filter-btn");
       const season = document.getElementById("season");
 
-      //Declare URLs globally
-      let UrlforteamStats =
-        "https://api.fenteng.dev/teamstatss";
-      let UrlforName = "https://api.fenteng.dev/filterbynamee";
-      let UrlforGames =
-        "https://api.fenteng.dev/filterbygamess";
-      let UrlforGoals =
-        "https://api.fenteng.dev/filterbygoalss";
-      let UrlforAssists =
-        "https://api.fenteng.dev/filterbyassistss";
+      //Declare URLs globally (start on the current season, 2026/27)
+      let UrlforteamStats = "https://api.fenteng.dev/teamstats2627";
+      let UrlforName = "https://api.fenteng.dev/filterbyname2627";
+      let UrlforGames = "https://api.fenteng.dev/filterbygames2627";
+      let UrlforGoals = "https://api.fenteng.dev/filterbygoals2627";
+      let UrlforAssists = "https://api.fenteng.dev/filterbyassists2627";
 
       season.addEventListener("change", function () {
         resetButtons();
