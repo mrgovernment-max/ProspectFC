@@ -157,8 +157,8 @@
       <div class="season-select-wrapper">
         <label for="season-select">Season</label>
         <select id="season-select" class="season-select">
-          <option value="2025-26" selected>2025/26</option>
-          <option value="2026-27">2026/27</option>
+          <option value="2026-27" selected>2026/27</option>
+          <option value="2025-26">2025/26</option>
         </select>
       </div>
 
@@ -218,8 +218,8 @@
 
       async function FetchMatches() {
         const seasonSelect = document.getElementById("season-select");
-        const season = seasonSelect ? seasonSelect.value : "2025-26";
-        const endpoint = SEASON_ENDPOINTS[season] || SEASON_ENDPOINTS["2025-26"];
+        const season = seasonSelect ? seasonSelect.value : "2026-27";
+        const endpoint = SEASON_ENDPOINTS[season] || SEASON_ENDPOINTS["2026-27"];
 
         let fixtures_container = document.querySelector(".fixtures-container");
         fixtures_container.innerHTML = `
